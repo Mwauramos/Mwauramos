@@ -1,1 +1,1 @@
-Computational Epidemiologist | Healthcare AI Engineer | ZENIK.AI
+Data Scientist | AI & Machine Learning Engineer | Business Intelligence | Building Data-Driven Solutions | ZENIK.AI
